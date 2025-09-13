@@ -1,0 +1,232 @@
+{
+  "heading": "Transformations",
+  "topics": [
+    {
+      "heading": "Transformations",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Is the shape reflected correctly in the mirror line?<br><img width='45%' src='./assests/images/question/1.png'>",
+          "options": [
+            { "text": "Yes" },
+            { "text": "No" },
+            { "text": "Cannot be determined" },
+            { "text": "None of these" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 2,
+          "question": "A shape is given below. Which of the following transformations shows this shape transformed by a flip over the dotted line?<br><img width='45%' src='./assests/images/question/2.png'>",
+          "options": [
+            { "image": "./assests/images/option/1.png" },
+            { "image": "./assests/images/option/2.png" },
+            { "image": "./assests/images/option/3.png" },
+            { "image": "./assests/images/option/4.png" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 3,
+          "question": "Which of the following statements is correct?<br><img width='45%' src='./assests/images/question/3.png'>",
+          "options": [
+            { "text": "Blue line is the line of reflection" },
+            { "text": "Green line is the line of reflection" },
+            { "text": "Both the statements are correct" },
+            { "text": "Both the statements are wrong" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 4,
+          "question": "Describe the transformation given below.<br><img width='45%' src='./assests/images/question/4.png'>",
+          "options": [
+            { "text": "3 units down and 4 unit left" },
+            { "text": "1 unit down and 3 units left" },
+            { "text": "3 units up and 1 unit right" },
+            { "text": "3 units down and 4 unit right" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "The black shape has been transformed into the following pattern. Which transformations best describe how the pattern was created?<br><img width='45%' src='./assests/images/question/5.png'>",
+          "options": [
+            { "text": "Translations" },
+            { "text": "Reflections" },
+            { "text": "Both translation and reflection" },
+            { "text": "None of these" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 6,
+          "question": "Translate the given figure by 5 units down and 4 unit left. Write the new coordinates of P, Q, R, S.<br><img width='40%' src='./assests/images/question/6.png'>",
+          "options": [
+            { "text": "P= (1,-1), Q=(0,0), R= (4,-3), S= (1,-3)" },
+            { "text": "P= (-1,-1), Q=(0,-1), R= (4,-3), S= (1,-3)" },
+            { "text": "P= (1,-1), Q=(4,0), R= (-4,-3), S= (-1,-3)" },
+            { "text": "P= (-3,0), Q=(0,0), R= (0,-2), S= (-3,-2)" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 7,
+          "question": "Reflect the point in the given line.<br><img width='40%' src='./assests/images/question/7.png'>",
+          "options": [
+            { "image": "./assests/images/option/5.png" },
+            { "image": "./assests/images/option/6.png" },
+            { "image": "./assests/images/option/7.png" },
+            { "image": "./assests/images/option/8.png" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 8,
+          "question": "Translate the given shape 4 units down and 6 units right. Then reflect the shape in the y-axis. Write the new coordinates of the indicated point.<br><img width='40%' src='./assests/images/question/8.png'>",
+          "options": [
+            { "text": "(-1,2)" },
+            { "text": "(3,0)" },
+            { "text": "(1,1)" },
+            { "text": "(-1,0)" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 9,
+          "question": "Write the coordinates of the vertices of the image formed by reflecting the shape in the given dotted line.<br><img width='40%' src='./assests/images/question/9.png'>",
+          "options": [
+            { "text": "A=(4,4), B=(4,1), C=(4,-5)" },
+            { "text": "A=(6,5), B=(4,1), C=(4,5)" },
+            { "text": "A=(5,3), B=(4,2), C=(5,1)" },
+            { "text": "A=(-6,1), B=(4,1), C=(1,5)" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 10,
+          "question": "Which of the following shows the given figure translated by 6 units down and 7 units right?<br><img width='40%' src='./assests/images/question/10.png'>",
+          "options": [
+            { "image": "./assests/images/option/9.png" },
+            { "image": "./assests/images/option/10.png" },
+            { "image": "./assests/images/option/11.png" },
+            { "image": "./assests/images/option/12.png" }
+          ],
+          "answer": 0
+        },
+        {
+    "questionNo": 11,
+    "question": "Sara says the shape is reflected correctly in the mirror line. Which of the following is true?<br><img width='40%' src='./assests/images/question/11.png'>",
+    "options": [
+      { "text": "Sara is wrong" },
+      { "text": "Sara is right" },
+      { "text": "The image is not reflected correctly" },
+      { "text": "Both A and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "A shape is given below. Which of the following transformations shows this shape transformed by a flip over the dotted line.<br><img width='40%' src='./assests/images/question/12.png'>",
+    "options": [
+       { "image": "./assests/images/option/25.png" },
+            { "image": "./assests/images/option/26.png" },
+            { "image": "./assests/images/option/27.png" },
+            { "image": "./assests/images/option/28.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Which of the following statement is correct.<br><img width='40%' src='./assests/images/question/13.png'>",
+    "options": [
+      { "text": "Blue line is the line of reflection" },
+      { "text": "Red line is the line of reflection" },
+      { "text": "Both A and B are correct" },
+      { "text": "Both A and B are wrong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Describe the transformation given below.<br><img width='40%' src='./assests/images/question/14.png'>",
+    "options": [
+      { "text": "3 units down and 4 unit left" },
+      { "text": "1 unit down and 3 units left" },
+      { "text": "3 units up and 3 unit right" },
+      { "text": "3 units down and 1 unit right" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "The black shape has been transformed into the following pattern. Which transformations best describe how the pattern was created?<br><img width='40%' src='./assests/images/question/15.png'>",
+    "options": [
+      { "text": "Translations" },
+      { "text": "Reflections" },
+      { "text": "Both translation and reflection" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Translate the given figure by 6 units down and 5 units left. Write the new coordinates of P, Q, R, S.<br><img width='40%' src='./assests/images/question/16.png'>",
+    "options": [
+      { "text": "P= (-4,-1), Q=(-1,-1), R= (-1,-3), S= (-3,-4)" },
+      { "text": "P= (-1,-1), Q=(0,-1), R= (4,-3), S= (1,-3)" },
+      { "text": "P= (1,-1), Q=(4,0), R= (-4,-3), S= (-1,-3)" },
+      { "text": "P= (-4,0), Q=(0,0), R= (0,-2), S= (-4,-2)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Reflect the point in the given line.<br><img width='40%' src='./assests/images/question/17.png'>",
+    "options": [
+       { "image": "./assests/images/option/33.png" },
+            { "image": "./assests/images/option/34.png" },
+            { "image": "./assests/images/option/35.png" },
+            { "image": "./assests/images/option/36.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Translate the given shape 4 units down and 6 units right. Then reflect the shape in the y-axis. Write the new coordinates of the indicated point.<br><img width='40%' src='./assests/images/question/18.png'>",
+    "options": [
+      { "text": "(-1,-2)" },
+      { "text": "(3,0)" },
+      { "text": "(1,2)" },
+      { "text": "(-1,2)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Write the coordinates of the vertex A of the image formed by reflecting the shape in the given dotted line.<br><img width='40%' src='./assests/images/question/19.png'>",
+    "options": [
+      { "text": "A=(4,4)" },
+      { "text": "A=(6,5)" },
+      { "text": "A=(5,3)" },
+      { "text": "A=(5,6)" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "The black shape has been transformed into the following pattern. Which transformations best describe how the pattern was created?<br><img width='40%' src='./assests/images/question/20.png'>",
+    "options": [
+      { "text": "Translations" },
+      { "text": "Reflections" },
+      { "text": "Both translation and reflection" },
+      { "text": "None of these" }
+    ],
+    "answer": 3
+  }
+      ]
+      
+       
+    }
+  ]
+}
